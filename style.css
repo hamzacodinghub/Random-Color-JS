@@ -1,0 +1,62 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Resetting margin and padding */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Body: Centering the button perfectly on the screen */
+body {
+    height: 100vh;
+    background-color: #1a1a1a;
+    /* Shuruat mein dark background */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: background-color 0.5s ease;
+    /* Isse color boht smoothly badlega! */
+}
+
+/* Premium Button Styling */
+#color-btn {
+    font-size: 18px;
+    font-weight: 600;
+    color: #1a1a1a;
+    background-color: #ffffff;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 50px;
+    /* Perfect rounded pill shape */
+    cursor: pointer;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+    transition: all 0.3s ease;
+}
+
+/* Hover Effect: Jab mouse button par jayega */
+#color-btn:hover {
+    transform: translateY(-3px);
+    /* Button thoda upar uthega */
+    box-shadow: 0 15px 25px rgba(0, 0, 0, 0.3);
+    background-color: #f0f0f0;
+}
+
+/* Active Effect: Jab button click hoga */
+#color-btn:active {
+    transform: translateY(-1px);
+    /* Dabne ka effect */
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.2);
+}
